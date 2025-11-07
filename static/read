@@ -1,0 +1,28 @@
+
+#  User  to  Admin 
+
+
+# python manage.py shell
+# user = User.objects.get(username='username_here')
+
+# # Make them admin
+# user.is_staff = True      # allows access to admin panel
+# user.is_superuser = True  # gives all permissions
+
+# user.save()
+# Step 4: Exit shell
+# python
+# Copy code
+# exit()
+# *************************************************************************************
+# Admin to User
+
+# python manage.py shell
+# user = User.objects.get(username='admin')
+
+
+# user.is_staff = True     
+# user.is_superuser = True  
+# user.save()
+
+# exit()
